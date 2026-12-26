@@ -12,7 +12,7 @@ const RESOURCES = {"assets/AssetManifest.bin": "835617eeb9099debca8ebafadfed8440
 "assets/assets/music/That_Old_Holiday_Feeling.aac": "26ce23ca2c04baf8188c61fc8f1a38e9",
 "assets/assets/sfx/sleigh_bell.mp3": "301f57022b028f56937edcaec458609a",
 "assets/FontManifest.json": "dc3d03800ccca4601324923c0b1d6d57",
-"assets/fonts/MaterialIcons-Regular.otf": "a33f987cde4becc5255ca33eb1da2a89",
+"assets/fonts/MaterialIcons-Regular.otf": "6b854db6a1c69cdec1a7a39c1e8434b0",
 "assets/NOTICES": "52ff8bdd0bb8691a1deeed6051242c18",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": "33b7d9392238c04c131b6ce224e13711",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
@@ -31,7 +31,7 @@ const RESOURCES = {"assets/AssetManifest.bin": "835617eeb9099debca8ebafadfed8440
 "canvaskit/skwasm_heavy.wasm": "8034ad26ba2485dab2fd49bdd786837b",
 "favicon.png": "b49c07f436e1d45a4016317be4447f89",
 "flutter.js": "888483df48293866f9f41d3d9274a779",
-"flutter_bootstrap.js": "0974f5d8198190b63539973aa1b4432c",
+"flutter_bootstrap.js": "ad0f5188e5de1e914790135298dc34a0",
 "icons/apple-touch-icon.png": "0c30882e32d951d6171eb0d13b3ef8d6",
 "icons/Icon-192.png": "2a8b5923fa03ba770a1d4b6411eac488",
 "icons/Icon-512.png": "567267a36f7c889052e97ee3a0615ae7",
@@ -39,7 +39,7 @@ const RESOURCES = {"assets/AssetManifest.bin": "835617eeb9099debca8ebafadfed8440
 "icons/Icon-maskable-512.png": "916182eca3e46becbd4fad70b64b3c37",
 "index.html": "abf1b237cada6e5e692f2e3b00536aad",
 "/": "abf1b237cada6e5e692f2e3b00536aad",
-"main.dart.js": "d5595a02148f36029a705b5481356774",
+"main.dart.js": "31069770eaba358f45a76cb6a1c90b84",
 "manifest.json": "855af8133023a60273c41c807ae4ffb6",
 "version.json": "a28671ca189d379aa520c2183773658b"};
 // The application shell files that are downloaded before a service worker can
